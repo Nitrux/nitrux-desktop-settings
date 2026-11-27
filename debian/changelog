@@ -1,3 +1,9 @@
+nitrux-desktop-settings (8.7.3) nitrux; urgency=medium
+
+  * Use hcvl.desktop for package and AppImage MIME defaults.
+
+ -- Uri Herrera <uri_herrera@nxos.org>  Fri, 27 Nov 2026 05:23:06 -0600
+
 nitrux-desktop-settings (8.7.2) nitrux; urgency=medium
 
   * Allow desktop session and toolkit variables through OpenRC user services.

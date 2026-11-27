@@ -32,7 +32,7 @@ hl.on("hyprland.start", function()
     hl.exec_cmd("nwsm finalize")
     hl.exec_cmd("brightnessctl -s set 48000")
     hl.exec_cmd("xdg-user-dirs-update")
-    hl.exec_cmd("nx-sys-usecase")
+    hl.exec_cmd("hcvl -v")
 end)
 
 

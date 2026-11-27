@@ -1,6 +1,6 @@
 [Default Applications]
-application/vnd.debian.binary-package=nx-file-interceptor.desktop
-application/x-debian-package=nx-file-interceptor.desktop
-application/x-rpm=nx-file-interceptor.desktop
-application/x-iso9660-appimage=nx-file-interceptor.desktop
-application/vnd.appimage=nx-file-interceptor.desktop
+application/vnd.debian.binary-package=hcvl.desktop
+application/x-debian-package=hcvl.desktop
+application/x-rpm=hcvl.desktop
+application/x-iso9660-appimage=hcvl.desktop
+application/vnd.appimage=hcvl.desktop
