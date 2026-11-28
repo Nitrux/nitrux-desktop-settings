@@ -1,3 +1,10 @@
+nitrux-desktop-settings (8.7.4) nitrux; urgency=medium
+
+  * Add the Onward OpenRC user service.
+  * Remove unused assets for wlogout.
+
+ -- Uri Herrera <uri_herrera@nxos.org>  Sat, 28 Nov 2026 14:54:24 -0500
+
 nitrux-desktop-settings (8.7.3) nitrux; urgency=medium
 
   * Use hcvl.desktop for package and AppImage MIME defaults.

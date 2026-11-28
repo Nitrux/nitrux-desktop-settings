@@ -1,0 +1,5 @@
+#!/sbin/openrc-run
+
+command="/usr/bin/onward"
+command_background="yes"
+pidfile="${XDG_RUNTIME_DIR}/onward.pid"
