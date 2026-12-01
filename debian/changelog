@@ -1,3 +1,9 @@
+nitrux-desktop-settings (8.7.5) nitrux; urgency=medium
+
+  * Remove steam, heroic, libreoffice, bottles, and itch.io install scripts
+
+ -- Uri Herrera <uri_herrera@nxos.org>  Mon, 30 Nov 2026 19:35:24 -0500
+
 nitrux-desktop-settings (8.7.4) nitrux; urgency=medium
 
   * Add the Onward OpenRC user service.
