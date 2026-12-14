@@ -43,6 +43,9 @@
       }
    },
    "providers": {
+      "ai": {
+         "enabled": false
+      },
       "applications": {
          "preferences": {
             "paths": [
@@ -92,10 +95,19 @@
       "developer": {
          "enabled": false
       },
+      "dictation": {
+         "enabled": false
+      },
       "font": {
          "enabled": false
       },
       "manage-shortcuts": {
+         "enabled": false
+      },
+      "media": {
+         "enabled": false
+      },
+      "notes": {
          "enabled": false
       },
       "power": {
@@ -108,11 +120,15 @@
          "enabled": false
       },
       "system": {
+         "enabled": false,
          "entrypoints": {
             "run": {
                "enabled": false
             }
          }
+      },
+      "theme": {
+         "enabled": false
       },
       "wm": {
          "enabled": false
