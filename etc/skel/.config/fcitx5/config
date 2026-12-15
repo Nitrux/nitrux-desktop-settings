@@ -1,0 +1,3 @@
+[Behavior]
+# A selection in Valenz applies across applications.
+ShareInputState=All

@@ -1,3 +1,10 @@
+nitrux-desktop-settings (8.7.8) nitrux; urgency=medium
+
+  * Start Fcitx as a user service and provide default input method profiles.
+  * Export input method variables in the Hyprland session.
+
+ -- Uri Herrera <uri_herrera@nxos.org>  Mon, 14 Dec 2026 14:26:48 -0600
+
 nitrux-desktop-settings (8.7.7) nitrux; urgency=medium
 
   * Update vicinae configuration.

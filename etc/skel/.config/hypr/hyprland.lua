@@ -53,6 +53,10 @@ hl.env("HYPRCURSOR_THEME", "nitrux_snow_cursors")
 hl.env("QT_AUTO_SCREEN_SCALE_FACTOR", "1")
 hl.env("QT_QPA_PLATFORM", "wayland;xcb")
 hl.env("QT_QPA_PLATFORMTHEME", "kde")
+hl.env("QT_IM_MODULE", "fcitx")
+
+-- GTK Wayland uses text-input-v3; XWayland clients use XIM.
+hl.env("XMODIFIERS", "@im=fcitx")
 
 hl.env("SDL_VIDEODRIVER", "wayland")
 
