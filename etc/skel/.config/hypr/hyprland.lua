@@ -88,8 +88,8 @@ hl.config({
 
     decoration = {
         rounding = 16,
-        active_opacity = 1.0,
-        inactive_opacity = 0.8,
+        active_opacity = 1.00,
+        inactive_opacity = 0.80,
         blur = {
             enabled = true,
             size = 6,
@@ -150,7 +150,7 @@ hl.config({
         kb_options = "",
         kb_rules = "",
         follow_mouse = 1,
-        sensitivity = 0,
+        sensitivity = 0.00,
         touchpad = {
             natural_scroll = false,
         },
@@ -247,7 +247,7 @@ hl.bind("XF86AudioNext", hl.dsp.exec_cmd("playerctl next"))
 hl.bind("XF86AudioPrev", hl.dsp.exec_cmd("playerctl previous"))
 
 hl.bind("SUPER + F12",
-    hl.dsp.global("org.maui.marina:launcher-hold"),
+    hl.dsp.global("org.nitrux.marina:launcher-hold"),
     {
         ignore_mods = true,
         transparent = true,
@@ -257,7 +257,7 @@ hl.bind("SUPER + F12",
 for index = 1, 10 do
     local key = index % 10
     hl.bind("SUPER + CTRL + " .. key,
-        hl.dsp.global("org.maui.marina:launcher-" .. index))
+        hl.dsp.global("org.nitrux.marina:launcher-" .. index))
 end
 
 
@@ -313,26 +313,14 @@ hl.window_rule({
 })
 
 hl.layer_rule({
-    match = { namespace = "logout_dialog" },
-    blur = true,
-    ignore_alpha = 0.4,
-})
-
-hl.layer_rule({
     match = { namespace = "^window$" },
     blur = true,
     ignore_alpha = 0.4,
 })
 
 hl.layer_rule({
-    match = { namespace = "^wofi$" },
-    blur = true,
-    ignore_alpha = 0.4,
-})
-
-hl.layer_rule({
     name = "valenz-blur",
-    match = { namespace = "^org.maui.valenz$" },
+    match = { namespace = "^org.nitrux.valenz$" },
     blur = true,
     blur_popups = true,
     ignore_alpha = 0.4,
@@ -340,10 +328,10 @@ hl.layer_rule({
 
 hl.layer_rule({
     name = "marina-blur",
-    match = { namespace = "^org.maui.marina$" },
+    match = { namespace = "^org.nitrux.marina$" },
     blur = true,
     blur_popups = true,
-    ignore_alpha = 0.4,
+    ignore_alpha = 0.05,
 })
 
 hl.layer_rule({
@@ -362,7 +350,7 @@ hl.layer_rule({
 
 hl.layer_rule({
     name = "qmlogout-blur",
-    match = { namespace = "^org.maui.qmlogout$" },
+    match = { namespace = "^org.nitrux.qmlogout$" },
     blur = true,
     blur_popups = true,
     ignore_alpha = 0.4,
@@ -377,4 +365,11 @@ hl.config({
     ecosystem = {
         no_update_news = true,
     },
+})
+
+hl.window_rule({
+    name = "maui-settings-disable-tiling",
+    enabled = false,
+    match = { class = ".*" },
+    float = true,
 })
