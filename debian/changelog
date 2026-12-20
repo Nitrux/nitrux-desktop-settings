@@ -1,3 +1,9 @@
+nitrux-desktop-settings (8.8.1) nitrux; urgency=medium
+
+  * Disable expansion of undersized textures in Hyprland during window resizing.
+
+ -- Uri Herrera <uri_herrera@nxos.org>  Sun, 20 Dec 2026 14:11:03 -0600
+
 nitrux-desktop-settings (8.8.0) nitrux; urgency=medium
 
   * Suppress the Fcitx5 Wayland keyboard layout warning by default.
